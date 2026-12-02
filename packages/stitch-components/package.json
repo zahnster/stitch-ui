@@ -23,7 +23,7 @@
     "@storybook/addon-cssresources": "6.2.9",
     "@storybook/addon-docs": "6.4.15",
     "@storybook/react": "6.4.15",
-    "babel-loader": "8.2.3",
+    "babel-loader": "8.4.1",
     "chromatic": "6.4.2",
     "classnames": "2.3.1",
     "fast-glob": "3.2.11",
